@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="vj-aurora" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBFFFC"/>
+      <stop offset="50%" stop-color="#EDFFFE"/>
+      <stop offset="100%" stop-color="#FAD1FF"/>
+    </linearGradient>
+    <linearGradient id="vj-bio" x1="4" y1="6" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00827C"/>
+      <stop offset="100%" stop-color="#CBFFFC"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="8" fill="#003734" stroke="#00827C" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M9.5 11.5L16.5 25.5L21 16.5" stroke="url(#vj-aurora)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 16.5L25.5 11.5" stroke="url(#vj-bio)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="26" cy="11" r="2.6" fill="#CBFFFC"/>
+</svg>

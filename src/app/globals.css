@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta Escura & Marca (Landing Page / Branding) */
+  --color-liquid-abyss: #012624;
+  --color-liquid-deep: #011d1c;
+  --color-liquid-kelp: #003734;
+  --color-liquid-mist: #edfffe;
+  --color-platinum: #ffffff;
+  --color-silver-mist: #bbc7c6;
+  --color-ash: #f2f2f2;
+  --color-slate-deep: #707777;
+  --color-lavender-phosphor: #fde9ff;
+  --color-bioluminescent: #00827c;
+  --color-aurora: #cbfffc;
+  --color-whatsapp: #25d366;
+
+  /* Tokens Semânticos Claros (Cadastro, Painel, Vitrine e Detalhes) */
+  --color-surface-canvas: #f7f9f8;
+  --color-surface-card: #ffffff;
+  --color-surface-muted: #eef3f1;
+  --color-ink-primary: #172b29;
+  --color-ink-secondary: #64748b;
+  --color-border-subtle: #e2e8e5;
+  --color-brand-primary: #00827c;
+  --color-brand-primary-hover: #006b66;
+  --color-brand-soft: #edfffe;
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --background: #f7f9f8;
+  --foreground: #172b29;
+  --card: #ffffff;
+  --card-foreground: #172b29;
+  --muted: #eef3f1;
+  --muted-foreground: #64748b;
+  --border: #e2e8e5;
+  --ring: #00827c;
+
+  --gradient-aurora: linear-gradient(
+    90deg,
+    rgb(203, 255, 252) 0%,
+    rgb(237, 255, 254) 26.25%,
+    rgb(255, 253, 250) 47.57%,
+    rgb(250, 209, 255) 88.96%
+  );
+  --gradient-bioluminescent: linear-gradient(
+    90deg,
+    rgb(0, 130, 124) 0%,
+    rgb(203, 255, 252) 100%
+  );
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: #00827c;
+    color: #edfffe;
+  }
+
+  :focus-visible {
+    outline: 2px solid #00827c;
+    outline-offset: 2px;
+  }
+}
+
+.bg-aurora-gradient {
+  background-image: var(--gradient-aurora);
+}
+
+.bg-bioluminescent-gradient {
+  background-image: var(--gradient-bioluminescent);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
